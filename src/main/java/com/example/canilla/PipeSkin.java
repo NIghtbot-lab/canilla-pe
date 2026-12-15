@@ -20,7 +20,6 @@ public enum PipeSkin implements StringRepresentable {
     SPRUCE_PLANKS("spruce_planks", Items.SPRUCE_PLANKS),
     BIRCH_PLANKS("birch_planks", Items.BIRCH_PLANKS),
     DARK_OAK_PLANKS("dark_oak_planks", Items.DARK_OAK_PLANKS),
-    WHITE_CONCRETE("white_concrete", Items.WHITE_CONCRETE),
     ANDESITE("andesite", Items.ANDESITE),
     GRANITE("granite", Items.GRANITE),
     DIORITE("diorite", Items.DIORITE);
