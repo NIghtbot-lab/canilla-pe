@@ -1,7 +1,49 @@
 {
   "variants": {
-    "": {
+    "skin=copper": {
       "model": "canilla:block/pipe"
+    },
+    "skin=stone": {
+      "model": "canilla:block/pipe_stone"
+    },
+    "skin=cobblestone": {
+      "model": "canilla:block/pipe_cobblestone"
+    },
+    "skin=stone_bricks": {
+      "model": "canilla:block/pipe_stone_bricks"
+    },
+    "skin=deepslate_bricks": {
+      "model": "canilla:block/pipe_deepslate_bricks"
+    },
+    "skin=bricks": {
+      "model": "canilla:block/pipe_bricks"
+    },
+    "skin=sandstone": {
+      "model": "canilla:block/pipe_sandstone"
+    },
+    "skin=oak_planks": {
+      "model": "canilla:block/pipe_oak_planks"
+    },
+    "skin=spruce_planks": {
+      "model": "canilla:block/pipe_spruce_planks"
+    },
+    "skin=birch_planks": {
+      "model": "canilla:block/pipe_birch_planks"
+    },
+    "skin=dark_oak_planks": {
+      "model": "canilla:block/pipe_dark_oak_planks"
+    },
+    "skin=white_concrete": {
+      "model": "canilla:block/pipe_white_concrete"
+    },
+    "skin=andesite": {
+      "model": "canilla:block/pipe_andesite"
+    },
+    "skin=granite": {
+      "model": "canilla:block/pipe_granite"
+    },
+    "skin=diorite": {
+      "model": "canilla:block/pipe_diorite"
     }
   }
 }

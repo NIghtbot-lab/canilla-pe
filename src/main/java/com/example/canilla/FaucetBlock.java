@@ -151,8 +151,20 @@ public class FaucetBlock extends Block {
     // ---- Lógica de conexión por tuberías ----
 
     private static boolean hasWater(Level level, BlockPos faucetPos, BlockState state) {
-        BlockPos back = faucetPos.relative(state.getValue(FACING).getOpposite());
-        return connectedToWater(level, back);
+        // Busca la conexión detrás de la canilla, atravesando hasta 2 bloques cualquiera
+        // (por ejemplo una pared), para poder esconder las tuberías del otro lado.
+        Direction backDir = state.getValue(FACING).getOpposite();
+        BlockPos p = faucetPos.relative(backDir);
+        for (int i = 0; i < 3; i++) {
+            if (connectedToWater(level, p)) {
+                return true;
+            }
+            if (level.getBlockState(p).isAir()) {
+                return false;
+            }
+            p = p.relative(backDir);
+        }
+        return false;
     }
 
     private static boolean connectedToWater(Level level, BlockPos start) {
