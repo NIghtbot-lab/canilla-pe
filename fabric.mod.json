@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "canilla",
+  "version": "${version}",
+  "name": "Canilla",
+  "description": "Canillas y tuberías: conecta una canilla a una fuente de agua y llena baldes y calderos.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.canilla.CanillaMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
