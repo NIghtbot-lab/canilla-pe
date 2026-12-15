@@ -33,9 +33,6 @@
     "skin=dark_oak_planks": {
       "model": "canilla:block/pipe_dark_oak_planks"
     },
-    "skin=white_concrete": {
-      "model": "canilla:block/pipe_white_concrete"
-    },
     "skin=andesite": {
       "model": "canilla:block/pipe_andesite"
     },
