@@ -1,0 +1,5 @@
+{
+  "block.canilla.faucet": "Faucet",
+  "block.canilla.pipe": "Pipe",
+  "message.canilla.no_water": "The faucet is not connected to a water source"
+}

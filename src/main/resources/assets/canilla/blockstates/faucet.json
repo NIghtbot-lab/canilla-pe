@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "canilla:block/faucet"
+    },
+    "facing=east": {
+      "model": "canilla:block/faucet",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "canilla:block/faucet",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "canilla:block/faucet",
+      "y": 270
+    }
+  }
+}

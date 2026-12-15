@@ -1,0 +1,5 @@
+{
+  "block.canilla.faucet": "Canilla",
+  "block.canilla.pipe": "Tubería",
+  "message.canilla.no_water": "La canilla no está conectada a una fuente de agua"
+}
